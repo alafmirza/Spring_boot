@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+          <footer id="fragment footer" th:fragment="footer1(input1,imput2)">
+          
+          <div>
+          
+           <h1>hello thi data is from fragment tag</h1>
+           
+           <h1 th:text="${input1}"></h1>
+            <h1 th:text="${input2}"></h1>
+           
+          
+          <p>
+                hello thi is fragment tag it is use to refrence the code not to re write the code multiple times.
+          </p>
+            
+          </div>
+       
+          </footer>
+</body>
+</html>

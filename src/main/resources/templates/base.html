@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:fragment="basetemp(content)">
+<head>
+<meta charset="UTF-8">
+<title>base template</title>
+</head>
+<body>
+
+  <h1>hello my name is Alaf Baig ,this is base template</h1>
+  <p>hello this is the base body inherit by about template</p>
+  
+    <div th:replace="${content}"></div>
+
+</body>
+</html>
