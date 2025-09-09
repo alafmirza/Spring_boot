@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Login Form</title>
+</head>
+
+<body>
+    <div class="main">
+
+        <form th:action="@{/process}" th:method="post"  th:object="${user}">
+        
+            <label for="first">
+                Username:
+            </label>
+            
+            <input type="text" id="first" name="Username" 
+                placeholder="Enter your Username" required>
+                
+                <p th:each="e:${#fields.errors('Username')}" th:text="${e}"><p>
+
+            <label for="password">
+                Password:
+            </label>
+            
+            
+            <input type="password" id="password" name="Password" 
+                placeholder="Enter your Password" required>
+
+            <div class="wrap">
+                <button type="submit">
+                    Submit
+                </button>
+                
+            </div>
+            
+        </form>
+    </div>
+</body>
+
+</html>
+     
+
+</body>
+</html>
